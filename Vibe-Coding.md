@@ -1,4 +1,6 @@
-# 멋지고 슬기로울 '바이브 코딩' 생활 
+# 더욱 슬기로울 '바이브 코딩' 생활 
+
+> 2025.10.17.-10.18. 구미
 
 ## 강의목표
 
@@ -39,7 +41,8 @@
 
 - (실습) AI Studio Build로 업무용 도구 개발하기
   - Build 생성 : Google Drive 연결 권한 설정
-  - 샘플을 Copy App으로 복사하기 : 인공지능 활용 관찰기록장
+  - AI학생관찰기록 https://ai.studio/apps/drive/1SKNlSYYjBnQE4u_-iBNdC8XlGKs5V8qP
+  - Copy App으로 복사하기
   - 프롬프트로 디버깅과 기능개선
 
 - 보다 전문적인 바이브 코딩 도구 소개
