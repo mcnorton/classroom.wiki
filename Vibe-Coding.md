@@ -40,7 +40,7 @@ Google 계정을 이용하면 편리함.
 
 ---
 
-# 1. (실습) Claude 프로젝트로 수업도구 제작하기 (https://www.claude.ai)
+# 1. (실습) Claude 프로젝트로 수업도구 제작하기
 
 ## 1.1 Claude 프로젝트 생성
 ## 1.2 첫 프롬프트 : 주사위 놀이, 파이 타이머, 팀게임 점수판 (선택)
@@ -74,7 +74,7 @@ Google 계정을 이용하면 편리함.
 
 ---
 
-# 2. AI Studio Build 로 업무용도구 개발하기 (https://aistudio.google.com)
+# 2. AI Studio Build 로 업무용도구 개발하기
 
 ## 2.1 Build 기능 활성화
 
@@ -83,7 +83,7 @@ Google 계정을 이용하면 편리함.
 
 ## 2.2 Copy App으로 복사하기
 
-  - AI학생관찰기록 https://ai.studio/apps/drive/1SKNlSYYjBnQE4u_-iBNdC8XlGKs5V8qP
+  - AI학생관찰기록(샘플) https://ai.studio/apps/drive/1SKNlSYYjBnQE4u_-iBNdC8XlGKs5V8qP
 
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/0c2b2077-1eaa-4c7b-879f-3d4f10db33ba" />
 
@@ -103,13 +103,17 @@ Google 계정을 이용하면 편리함.
 
 ## 2.4 프롬프트로 디버깅과 기능개선
 
-### 디버그 : 작동하지 않는 문제를 수정
+### **디버그** 
+
+작동하지 않는 문제를 수정
 
 - 직접 실행하면서 문제를 찾아보기
-- 현재상태 + 요구사항 + (진행방법) 프롬프트로 요청
+- **현재상태 + 요구사항 + (절차)** 프롬프트로 요청
 - 문제가 해결되지 않았어. 라고 해도 해결함.
 
-### **기능 개선** : 여기부터 창의력과 디테일의 영역 (실습)
+### **기능 개선** 
+
+여기부터 창의력과 디테일의 영역 (실습)
 
 #### 불편함 찾기
 
@@ -119,7 +123,7 @@ Google 계정을 이용하면 편리함.
 
 #### 프롬프트로 요청
 
-(상태) - (요구사항) - 절차
+**현재상태 + 요구사항 + (절차)**
 
 [프롬프트 예시]
 
@@ -141,9 +145,16 @@ Google 계정을 이용하면 편리함.
 ## 3. 보다 전문적인 바이브 코딩 도구 소개
 
 - Cursor, VSCode Copilot
-- 전문적인 배포와 더욱 쓸모있는 도구로
+- Lovable, replit...
+- 정교한 기능 구현으로 더욱 쓸모있게 완성
+  - 내가 쓸 도구를
+  - 내 손으로 만들기
+  - 취미삼아
+  - 카페에서
+  - 있어빌리티(?)
 
-### AI ClassNote 웹서비스
+
+### AI ClassNote 1.0 온라인서비스 출시 (오픈소스)
 
 https://mcnorton.github.io/ai-classnote/
 
@@ -152,8 +163,9 @@ https://mcnorton.github.io/ai-classnote/
 1. AI Studio로 초안 제작 후
 2. Download App 으로 내려받기
 3. Cursor AI를 이용해서 정교한 기능 추가
-4. Gemini API Key 를 발급받아서 넣으면, 인공지능 요약 기능이 활성화 됨. (AI Studio Build 에서는 인공지능 Gemini API Key가 기본으로 추가되어 있음)
-5. Github Pages에 업로드하여 온라인 서비스 (AI Studio 에서는 Share app 기능으로 소수에게 공유)
+4. 개인의 Gemini API Key 를 발급받아서 크래딧을 사용
+5. API Key를 넣으면 인공지능 요약 기능이 활성화 됨. (AI Studio Build 에서는 인공지능 Gemini API Key가 기본으로 추가되어 있음)
+6. 인터넷 서버에서 전세계 온라인 서비스 가능 (AI Studio 에서는 Share app 기능으로 소수에게 공유)
 
 
 ---
