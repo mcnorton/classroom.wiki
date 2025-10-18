@@ -11,8 +11,11 @@
 
 ---
 
-#  
-#  
+.  
+.  
+.  
+.  
+.  
 
 ## 2025.10.17. ~ 10.18. 인공지능 교사연수 (구미)
   
@@ -21,8 +24,22 @@
 
 ### 더욱 슬기로울 '바이브 코딩' 생활 강의노트 열기 : [[Vibe-Coding]]
 
-#  
-#  
+### Gift
+
+- AI 학생관찰기록 : AI ClassNote
+  - https://mcnorton.github.io/ai-classnote
+
+- 교실화면 시계와 알림장 : MoMemo
+  - https://www.momemo.net
+
+- 한국역사연표 모바일 앱
+  - https://mcnorton.github.io/korea_history
+
+.  
+.  
+.  
+.  
+.  
 
 ---
 
