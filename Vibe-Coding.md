@@ -65,10 +65,23 @@ Google 계정을 이용하면 편리함.
 
 # [ 8교시 ] 1. Claude 프로젝트로 수업도구 제작하기
 
-## 1.1 Claude 프로젝트 생성
+## 1.1 Claude > 프로젝트 생성
+
 ## 1.2 첫 프롬프트 : 주사위 놀이, 파이 타이머, 팀게임 점수판 (선택)
 
-- 주사위놀이 https://claude.ai/public/artifacts/b0bb3345-f1b9-4604-919f-6ecd52ee18ca
+### 팀 게임 점수판
+
+<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/0c9c356c-2a67-4e43-84f4-79ae849effa4" />
+
+[프로그래밍 프롬프트]
+```
+나는 초등학교 교사야. 수업시간에 간단히 팀 퀴즈 게임을 하려고 해. 화면에 띄워줄 수 있는 점수판을 만들고 싶어. 현재 6팀으로 나누어져 있어.
+```
+
+
+
+### 주사위놀이 
+예시 https://claude.ai/public/artifacts/b0bb3345-f1b9-4604-919f-6ecd52ee18ca
 
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/ca2386a3-dbf4-4469-b20b-8c5134f0abe5" />
 
@@ -78,7 +91,8 @@ Google 계정을 이용하면 편리함.
 간단한 모바일 웹페이지를 만들어보자.
 ```
 
-  - 쉬는시간테트리스 https://claude.ai/public/artifacts/c6279dd6-3283-4a3a-8210-9738f1513283
+### 쉬는시간테트리스 
+예시 https://claude.ai/public/artifacts/c6279dd6-3283-4a3a-8210-9738f1513283
 
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/4ce59f06-e6a5-47d9-8c1c-d746ff13b8f8" />
 
@@ -93,9 +107,16 @@ Google 계정을 이용하면 편리함.
 
 ## 1.3 디버깅과 기능개선
 
+프롬프트 작성 요령
+- [ ] 상태 : 문제상황을 묘사하거나 화면캡쳐를 첨부
+- [ ] 요구 : 원하는 기능을 설명하거나, 1.2.3.4... 로 나누어 정리
+- [ ] 절차 : 바로 적용하도록 하거나, 묻고 작업하게 허거나.
+
+
 ## 1.4 게시하여 공유하기
 
-
+- [게시] 기능 실행
+- URL 복사하여 활용
 
 
 
@@ -107,7 +128,7 @@ Google 계정을 이용하면 편리함.
 
 # [ 9교시 ] 2. AI Studio Build 로 업무용도구 개발하기
 
-## 2.1 Build 기능 활성화
+## 2.1 AI Studio > Build 기능 활성화
 
 - Google Drive 연결 권한 설정
 
@@ -155,7 +176,7 @@ Google 계정을 이용하면 편리함.
 #### 프롬프트로 요청
 
 > [!TIP]
-> 현재상태 + 요구사항 + (절차)**
+> 현재 + 요구 + (절차)**
 
 [프롬프트 예시]
 
